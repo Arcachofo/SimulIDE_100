@@ -1,0 +1,21 @@
+Analog to Digital Converter.
+
+Property: (default value)
+
+Main:
+- Size: (8 Bits)
+   Number of output pins.
+
+- Reference Voltage: (5 V)
+   Voltage asigned to the maximum value.
+
+Electric:
+#include logicoutputs
+- Invert Outputs: (no)
+   Invert output pins.
+
+- Open Drain: (yes)
+   If yes, output act as an open drain:
+   It can sink but not source current.
+
+#include logicedges

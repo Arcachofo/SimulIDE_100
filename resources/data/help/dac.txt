@@ -1,0 +1,17 @@
+Digital to Analog Converter.
+
+Property: (default value)
+
+Main:
+- Size: (8 Bits)
+   Number of input pins.
+
+- Reference Voltage: (5 V)
+   Voltage asigned to the maximum value.
+
+Electric:
+#include logicinputs
+- Invert Inputs: (no)
+   Invert input pins.
+
+#include logicedges

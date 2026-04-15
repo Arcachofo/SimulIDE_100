@@ -1,0 +1,18 @@
+Converts from decimal to seven segment.
+
+Property: (default value)
+
+Electric:
+#include logicinputs
+- Invert Inputs: (no)
+   Invert input pins.
+
+#include logicoutputs
+- Invert Outputs: (no)
+   Invert output pins.
+
+- Open Drain: (yes)
+   If yes, output act as an open drain:
+   It can sink but not source current.
+
+#include logicedges
